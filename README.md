@@ -83,3 +83,5 @@ node --check web/app.js
 ~~~
 
 The Java tests check signed positions, half-even rounding, exact attribution, totals beyond signed 64-bit range, the zero-shock case, and TSV validation through the CLI. CI also calls the workbench over loopback.
+
+[Engineering walkthrough](ENGINEERING.md) covers a reproducible comparison, the expected evidence, and the model boundary.
